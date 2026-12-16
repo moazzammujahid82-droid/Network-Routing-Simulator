@@ -22,7 +22,7 @@ struct Router{
 
 struct Graph{
 
-    int routers[MAX];
+    int routers[MAXN];
     int count = 0;
 
 };
